@@ -3,7 +3,13 @@ Hotel Booking Analysis - EDA
 Project Overview:
 EDA of hotel booking data to analyze guest behavior, pricing, and cancellations for City vs Resort hotels.
 
- Key Insights
+Tech Stack
+- Python(Data analysis)
+- Pandas (Data manipulation)
+- Matplotlib/Seaborn(Visualization)
+- Jupyter Notebook(Interactive analysis)
+
+Key Insights
 1. Guest Origin: Portugal (PRT) - 41.8% of guests
 2. Pricing: City Hotel ($101.42) > Resort Hotel ($95.03)
 3. Busiest Month: August (11,742 bookings)
