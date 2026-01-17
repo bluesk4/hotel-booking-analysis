@@ -1,6 +1,6 @@
 Hotel Booking Analysis - EDA
 
-Project Overview
+Project Overview:
 EDA of hotel booking data to analyze guest behavior, pricing, and cancellations for City vs Resort hotels.
 
  Key Insights
@@ -9,7 +9,7 @@ EDA of hotel booking data to analyze guest behavior, pricing, and cancellations 
 3. Busiest Month: August (11,742 bookings)
 4. Cancellation Rate:37% overall, City Hotel worse (41.7%)
 5. Popular Meal: Bed & Breakfast (77% of bookings)
-6. Average Stay: Resort Hotel longer (3.9 vs 2.5 nights)
+6. Average Stay: Resort Hotel (3.9 nights), City Hotel(2.5 nights)
 
 How to Run
 1. Install: `pip install pandas numpy matplotlib seaborn, plotly`
